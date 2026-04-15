@@ -1,0 +1,13 @@
+:root {
+  --font-family: 'Roboto', sans-serif;
+  --font-weight-bold: 700;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+
+  --main-bg: #e7f3f8;
+  --button-bg: #a5d7ee;
+  --color-text-primary: black;
+  --font-body-size: 24px;
+  --font-h1-size: 48px;
+  --font-h2-size: 36px;
+}

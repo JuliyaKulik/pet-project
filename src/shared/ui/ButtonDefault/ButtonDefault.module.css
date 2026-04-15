@@ -1,0 +1,6 @@
+.button {
+  padding-block: 12px;
+  padding-inline: 24px;
+  border: none;
+  cursor: pointer;
+}

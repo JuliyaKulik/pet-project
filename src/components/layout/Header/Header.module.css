@@ -1,0 +1,44 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+}
+
+.navMenu {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.headerBtn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.headerBtnCurrency {
+  border-radius: 50px;
+  background-color: transparent;
+  transition: background-color 0.2s ease;
+}
+
+.headerBtnCurrency:hover,
+.headerBtnFavourite:hover {
+  background-color: var(--button-bg);
+}
+
+.headerBtnFavourite {
+  border-radius: 50px;
+  background-color: transparent;
+  transition: background-color 0.2s ease;
+}
+
+.headerBtnAuth {
+  border-radius: 50px;
+  background-color: var(--button-bg);
+}

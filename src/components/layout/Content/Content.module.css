@@ -1,0 +1,42 @@
+.hero {
+  position: relative;
+  width: 100%;
+  min-block-size: 520px;
+  padding-bottom: 60px;
+  overflow: visible;
+  margin-bottom: 90px;
+}
+
+.heroBackground {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.heroTitle {
+  position: absolute;
+  top: 80px;
+  left: 60px;
+  max-inline-size: 450px;
+  font-family: var(--font-family);
+  color: var(--color-text-primary);
+  font-size: var(--font-h1-size);
+  font-weight: var(--font-weight-bold);
+  z-index: 2;
+}
+
+.searchSection{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 3;
+  transform: translateY(80px);
+  min-block-size: 230px;
+}
+

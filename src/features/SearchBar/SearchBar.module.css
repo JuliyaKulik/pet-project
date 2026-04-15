@@ -1,0 +1,57 @@
+.searchContainer {
+  background-color: white;
+  max-inline-size: 1000px;
+  width: 100%;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.searchTitle {
+  font-size: var(--font-h2-size);
+}
+
+.searchForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.searchFormCity {
+  inline-size: 100%;
+}
+
+.anotherSearchForm {
+  display: flex;
+  gap: 50px;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.searchDate {
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.searchGuests {
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.searchFormBtn {
+  display: flex;
+  justify-content: center;
+}
+
+.searchFormBtn .searchBtn {
+  inline-size: 100%;
+  margin-top: 10px;
+}
+
+.searchBtn {
+  background-color: var(--button-bg);
+  border-radius: 12px;
+}
